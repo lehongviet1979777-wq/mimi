@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/mimi/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="MiMi – Ghi chú và ảnh có khoá, cất ngay trên máy của bạn">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="MiMi">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>MiMi</title>
+  <meta name="theme-color" content="#081E4B">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; background: #040F2C; height: 100%; }
+    #mimi-loading { color: #EAF4FF; font: 22px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif;
+      position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 24px; box-sizing: border-box; }
+  </style>
+  <!-- V1.2 Web: chỗ cất có khoá trong máy (IndexedDB). Nạp trước MiMi. -->
+  <script src="mimi_store.js"></script>
+  <!-- 04/12/2026: chụp ảnh bằng camera ngay trong MiMi (máy tính, điện thoại, máy tính bảng). -->
+  <script src="mimi_camera.js"></script>
+  <!-- Ghi âm + nghe ngay trong MiMi (máy tính, điện thoại, máy tính bảng) -->
+  <script src="mimi_audio.js"></script>
+  <!-- Quay video + xem video ngay trong MiMi (máy tính, điện thoại, máy tính bảng) -->
+  <script src="mimi_video.js"></script>
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <div id="mimi-loading">Đang mở MiMi…</div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
